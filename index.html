@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groupe Bois & Bâtisseurs</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Groupe Bois & Bâtisseurs : Cambrai Charpente, Picardie Charpente, FCB Charpentes, FCB Constructions et Transports HLS. Charpente, lamellé-collé, ossature bois, gros œuvre et préfabrication béton dans les Hauts-de-France, savoir-faire depuis 1872.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F2,#0E1626);--card:light-dark(#FFFFFF,#16213A);--ink:light-dark(#13294B,#EEF1F6);--soft:light-dark(#4A5770,#B4BDCC);--line:light-dark(#E3DACB,#2A3756);--navy:#13294B;--gold:#C98A1B;--goldtx:light-dark(#8F5D12,#E0A63A);--wood:#D9A86C}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5vw,54px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+em.f{font-family:Fraunces,Georgia,serif;font-weight:500;color:var(--goldtx)}
+a{color:inherit}p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;background:var(--gold);color:#13294B;font-weight:600;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[data-view]{display:none}[data-view].on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;margin-right:auto}
+.brand b{font-size:20px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.brand small{display:block;font-size:11px;letter-spacing:.3em;opacity:.8;font-weight:600}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;border-radius:6px;text-decoration:none;font-weight:500;font-size:15.5px;color:#DCE3EE}
+nav a:hover{background:#ffffff14;color:#fff}
+nav a.on{color:#fff;background:#ffffff1f;box-shadow:inset 0 -2px 0 var(--gold)}
+@media(max-width:760px){header .wrap{padding-block:8px;gap:6px}nav{width:100%;gap:2px}nav a{padding:10px 9px;font-size:15px}nav a[href='#accueil']{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Groupe Bois et Bâtisseurs, accueil">
+      <svg width="52" height="44" viewBox="0 0 120 100" aria-hidden="true"><path d="M12 80 L60 16 L108 80" fill="none" stroke="#fff" stroke-width="9"/><path d="M12 80H108" stroke="#fff" stroke-width="7"/><path d="M60 18V80M60 80L36 48M60 80L84 48" stroke="#fff" stroke-width="5" fill="none"/><path d="M2 93C36 82 84 82 118 93" fill="none" stroke="#E0A63A" stroke-width="7" stroke-linecap="round"/></svg>
+      <span><small>GROUPE</small><b>Bois <em class="f" style="color:#E0A63A">&amp;</em> Bâtisseurs</b></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#groupe">Le groupe</a>
+      <a href="#societes">Nos sociétés</a>
+      <a href="#metiers">Métiers</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#recrutement">Recrutement</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ ACCUEIL ============ -->
+<section data-view="accueil" class="on">
+<style>
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;padding-block:56px 0}
+.hero p.lead{font-size:18.5px;color:#DCE3EE;max-width:34em;margin:20px 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+.hero svg.ill{width:100%;height:auto;display:block;align-self:end}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .cta{margin-bottom:8px}}
+.figs{background:var(--gold);color:#13294B}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-block:26px}
+.figs b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1}
+.figs span{font-size:14.5px;font-weight:500}
+@media(max-width:700px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.band{padding-block:72px}
+.band>.wrap>p.intro{color:var(--soft);max-width:44em;margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:36px}
+.co{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;text-decoration:none;transition:transform .15s}
+.co:hover{transform:translateY(-3px);border-color:var(--gold)}
+.co .tag{font-size:13.5px;color:var(--goldtx);font-weight:600}
+.co p{color:var(--soft);font-size:15.5px}
+.co .go{margin-top:auto;font-weight:600;font-size:15px}
+</style>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Du bois à la pose, <em class="f" style="color:#E0A63A">un seul groupe.</em></h1>
+      <p class="lead">Cinq entreprises des Hauts-de-France réunies autour d'un savoir-faire familial né en 1872 : charpente traditionnelle et industrielle, lamellé-collé, ossature bois, gros œuvre et transport.</p>
+      <div class="cta"><a class="btn" href="#societes">Découvrir nos sociétés</a><a class="btn ghost" href="#contact">Demander un devis</a></div>
+    </div>
+    <svg class="ill" viewBox="0 0 640 420" role="img" aria-label="Illustration : une grue pose une ferme de charpente sur une maison à ossature bois, un camion plateau livre des poutres">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13294B"/><stop offset="1" stop-color="#1D3B6B"/></linearGradient></defs>
+      <rect width="640" height="420" fill="url(#sky)"/>
+      <circle cx="560" cy="70" r="34" fill="#E0A63A" opacity=".9"/>
+      <!-- grue -->
+      <g stroke="#DCE3EE" stroke-width="3" fill="none">
+        <path d="M120 380V60"/><path d="M134 380V60"/>
+        <path d="M120 80l14 20M134 100l-14 20M120 120l14 20M134 140l-14 20M120 160l14 20M134 180l-14 20M120 200l14 20M134 220l-14 20M120 240l14 20M134 260l-14 20M120 280l14 20M134 300l-14 20M120 320l14 20M134 340l-14 20"/>
+        <path d="M70 60H520"/><path d="M70 72H520"/>
+        <path d="M127 20L70 60M127 20L520 60"/><path d="M127 20V60"/>
+      </g>
+      <rect x="64" y="60" width="40" height="24" fill="#DCE3EE"/>
+      <path d="M400 72V150" stroke="#DCE3EE" stroke-width="2"/>
+      <rect x="392" y="146" width="16" height="10" fill="#E0A63A"/>
+      <path d="M400 156L350 196M400 156L450 196" stroke="#DCE3EE" stroke-width="1.5"/>
+      <!-- ferme suspendue -->
+      <g fill="none" stroke="#D9A86C" stroke-width="7" stroke-linejoin="round"><path d="M330 236L400 186L470 236Z"/><path d="M400 186V236M400 236L368 213M400 236L432 213" stroke-width="4"/></g>
+      <!-- maison ossature -->
+      <g stroke="#D9A86C" stroke-width="5" fill="none">
+        <path d="M300 380V290H500V380"/>
+        <path d="M325 380V290M350 380V290M375 380V290M425 380V290M450 380V290M475 380V290"/>
+        <path d="M300 335H500"/><path d="M300 380L375 290" stroke="#E0A63A"/>
+      </g>
+      <g fill="none" stroke="#D9A86C" stroke-width="7" stroke-linejoin="round"><path d="M290 290L400 240L510 290Z"/></g>
+      <!-- camion -->
+      <g>
+        <rect x="140" y="352" width="120" height="10" fill="#DCE3EE"/>
+        <rect x="146" y="332" width="100" height="9" fill="#D9A86C"/><rect x="146" y="342" width="100" height="9" fill="#C98A1B"/>
+        <path d="M262 362V326h22l14 16v20Z" fill="#DCE3EE"/>
+        <circle cx="168" cy="366" r="10" fill="#0B1A33" stroke="#DCE3EE" stroke-width="3"/><circle cx="276" cy="366" r="10" fill="#0B1A33" stroke="#DCE3EE" stroke-width="3"/>
+      </g>
+      <path d="M0 380H640" stroke="#C98A1B" stroke-width="4"/>
+      <rect y="382" width="640" height="38" fill="#0B1A33"/>
+      <path d="M20 404C200 392 440 392 620 404" fill="none" stroke="#C98A1B" stroke-width="3" opacity=".6"/>
+    </svg>
+  </div>
+</div>
+<div class="figs"><div class="wrap">
+  <div><b>1872</b><span>naissance du savoir-faire, à Thun-l'Évêque</span></div>
+  <div><b>5</b><span>sociétés dans le groupe</span></div>
+  <div><b>6<sup style="font-size:.5em">e</sup></b><span>génération de charpentiers</span></div>
+  <div><b>4 ha</b><span>de site à Paillencourt, dont 4 500 m² couverts</span></div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>Cinq entreprises, <em class="f">un même chantier.</em></h2>
+  <p class="intro">Chaque société garde son nom, ses équipes et son ancrage local. Ensemble, elles couvrent tout le parcours d'un projet : étude, fabrication, livraison et pose.</p>
+  <div class="cards" id="homeCards"></div>
+</div></div>
+
+<style>
+.story{background:var(--card);border-block:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:72px}
+.story blockquote{margin:0;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(24px,2.8vw,32px);line-height:1.25}
+.story p{color:var(--soft);margin-top:16px}
+@media(max-width:820px){.story .wrap{grid-template-columns:1fr;gap:24px}}
+</style>
+<style>
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.strip a{display:block;position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.strip a:hover img{transform:scale(1.04)}
+.strip span{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,#0B1A33e6);color:#fff;font-weight:600;font-size:15px;line-height:1.3}
+@media(max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Sur nos <em class="f">chantiers.</em></h2>
+  <div class="strip">
+    <a href="#realisations"><img src="img/cc-coll.jpg" alt="Charpente d'un bâtiment collectif par Cambrai Charpente" loading="lazy"><span>Charpente d'un collectif · Cambrai Charpente</span></a>
+    <a href="#realisations"><img src="img/fcb-lillers.jpg" alt="Complexe sportif de Lillers" loading="lazy"><span>Complexe sportif de Lillers · FCB Constructions</span></a>
+    <a href="#realisations"><img src="img/fcbc-coupole.jpg" alt="Coupole en lamellé-collé cintré" loading="lazy"><span>Lamellé-collé cintré · FCB Charpentes</span></a>
+    <a href="#realisations"><img src="img/fcb-aire.jpg" alt="Résidence de 37 logements à Aire-sur-la-Lys" loading="lazy"><span>37 logements à Aire-sur-la-Lys · FCB Constructions</span></a>
+  </div>
+</div></div>
+
+<div class="story"><div class="wrap">
+  <blockquote>Le savoir d'une tradition, <span style="color:var(--goldtx)">la force d'un groupe.</span></blockquote>
+  <div>
+    <p style="margin-top:0">Tout commence en 1872 avec Alexandre Clavier, charpentier de marine, qui construit des péniches en bois. Quand les coques deviennent métalliques en 1954, la famille se tourne vers la charpente traditionnelle. Six générations plus tard, ce métier a donné naissance à un groupe.</p>
+    <p><a class="btn ghost" href="#groupe" style="margin-top:8px">Lire notre histoire</a></p>
+  </div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>Six métiers <em class="f">complémentaires.</em></h2>
+  <div class="cards" id="homeMetiers" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr))"></div>
+</div></div>
+</section>
+
+<!-- ============ GROUPE ============ -->
+<section data-view="groupe">
+<style>
+.phead{background:var(--navy);color:#fff;padding-block:56px}
+.phead p{color:#DCE3EE;max-width:44em;margin-top:14px;font-size:18px}
+.tl{list-style:none;margin:40px 0 0;padding:0;border-left:3px solid var(--gold)}
+.tl li{position:relative;padding:0 0 30px 28px}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.tl b{display:block;font-size:26px;font-weight:800;color:var(--goldtx)}
+.tl p{color:var(--soft);max-width:40em}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:28px}
+@media(max-width:820px){.mapgrid{grid-template-columns:1fr}}
+#map{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block}.m-sea{fill:light-dark(#DCE8F2,#13233D)}.m-bel{fill:light-dark(#ECE7DD,#1A2233)}.m-fr{fill:light-dark(#F6F2EA,#1E2940);stroke:light-dark(#D8CFBF,#2E3B57);stroke-width:1.2}.m-hdf{fill:light-dark(#FFFFFF,#24324F);stroke:light-dark(#BFB29C,#41527A);stroke-width:1.6}.m-dep{font:600 21px Archivo,sans-serif;letter-spacing:.12em;fill:light-dark(#A89A82,#6F7FA0)}.m-seal{font:italic 500 26px Fraunces,serif;fill:light-dark(#7C98B5,#5B7899)}.m-city{fill:light-dark(#8A96AA,#7C8AA5)}.m-cityl{font:500 20px Archivo,sans-serif;fill:light-dark(#6B778C,#9AA6BC)}.m-pin circle{fill:#C98A1B;stroke:#fff;stroke-width:3}.m-pin .m-pin-in{fill:#13294B;stroke:none}.m-pl{font:800 27px Archivo,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}.m-pc{font:600 21px Archivo,sans-serif;fill:var(--goldtx);paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.legend li{display:flex;gap:12px;align-items:baseline}
+.legend i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--gold);transform:translateY(2px)}
+.legend span{color:var(--soft);font-size:15px}
+</style>
+<div class="phead"><div class="wrap">
+  <h1>Le groupe</h1>
+  <p>Une histoire familiale de plus de 150 ans, devenue un groupe de cinq sociétés entre le Pas-de-Calais, le Nord et l'Oise.</p>
+</div></div>
+<div class="band"><div class="wrap">
+  <h2>Notre histoire</h2>
+  <ol class="tl">
+    <li><b>1872</b><p>Alexandre Clavier, charpentier de marine, fonde l'entreprise à Thun-l'Évêque. Sous le nom « Clavier Frères », on y construit des péniches en bois.</p></li>
+    <li><b>1954</b><p>L'arrivée des péniches en métal pousse la famille vers un nouveau métier : la charpente traditionnelle.</p></li>
+    <li><b>1972</b><p>Cambrai Charpente s'installe à Paillencourt, sur un site qui atteint aujourd'hui 4 hectares, dont 4 500 m² couverts.</p></li>
+    <li><b>1982</b><p>Création de Picardie Charpente à Longueil-Sainte-Marie, dans l'Oise.</p></li>
+    <li><b>2014</b><p>Sylvain Clavier, 6<sup>e</sup> génération de charpentiers, prend la direction de Cambrai Charpente après 15 ans dans l'entreprise familiale.</p></li>
+    <li><b>2026</b><p>Naissance du Groupe Bois & Bâtisseurs : Cambrai Charpente, Picardie Charpente, FCB Charpentes, FCB Constructions et Transports HLS se réunissent sous une même bannière.</p></li>
+  </ol>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Implantations</h2>
+  <div class="mapgrid">
+    <svg id="map" viewBox="0 0 1000 1146" role="img" aria-label="Carte des implantations du groupe dans les Hauts-de-France"><rect class="m-bel" width="1000" height="1146"/><path class="m-sea" d="M431.8 0L405.2 16.8L364.3 34L354.3 36.8L336.3 33.1L294.4 46.3L285.4 45L284.8 53.8L267.4 52.5L257.7 60.6L243.3 59.9L235.7 64.2L191.8 71.8L182.9 78L176.7 76.6L146 87.2L128.4 96.1L99 127.3L79.2 131L77.3 140.8L86.6 172.6L86.2 188.6L82.7 203.3L71.4 221.9L76.4 251.4L76.8 289.2L78.4 294.2L91.3 308.7L79.8 307.6L77.1 318.6L74.6 356.6L69.7 381.3L77.8 391.1L93.3 395L98.8 405.4L89.1 401.1L75 402L68.1 406.3L63.7 442L67.6 453.8L82.1 455.9L82.6 462.3L92.4 477.7L106 478.5L113.2 494.6L109.6 499L94 491L83.5 493.3L67.3 477.6L55.1 484.8L45 500.3L35.2 533L10.7 556.5L0 562.9L0 0L431.8 0Z"/><path class="m-hdf" d="M911.8 909.4L910.3 929.2L902.6 930L896.6 919.7L885.2 920L873 904L863.8 911.6L852.5 905.2L843.3 910.3L849.6 918L846.8 927.1L822.9 931.3L810.9 941.5L796.2 943.9L777.6 954.1L782.1 965.5L781.4 980.4L786.7 992.7L783.9 1008.9L795.6 1010.7L798.1 1023.4L805.2 1027.6L813.9 1025.4L813.1 1036.3L797.2 1043.6L791.1 1037.6L780.8 1040.7L770.3 1039.4L766.2 1047.6L766.7 1056.8L776 1076.3L758.5 1087.8L758.5 1101.3L778.9 1097.3L784.4 1099.5L789.2 1110.3L784.8 1116.2L775.8 1118L769.7 1137.2L759.9 1140.1L762.2 1145.6L648.3 1145.6L644.7 1133.8L616.4 1110.4L621 1087L611.4 1075.2L615.3 1066.6L583.7 1057.1L590.7 1051.2L591.3 1044.2L606.7 1038.6L600.5 1033.9L598.9 1019.2L594.1 1015L578.8 1015L576.3 1009L559.5 1006.4L560.1 1020L548.4 1018L549.4 1006L545.3 999.8L560.3 994.8L567.3 1004.9L572.8 998.6L568.1 982L571.2 967.6L552.9 961.9L547.3 949.2L559.8 939.7L573.9 943.1L584.7 934.9L585.3 923.2L590.7 921L593.4 887.3L604 891.2L614.5 886.6L613.8 880.8L595.6 872L600.4 858.6L592 845.8L600.4 844.1L603.9 832.3L602.4 816.7L606.7 815L600.7 800.5L591 790.5L597.5 785.9L592.5 772.5L598.5 768.1L599.5 746.5L591.1 719.5L580.6 706L588.5 701.1L586 685L578.3 680.1L588.3 673.7L587.6 661.8L600 652.3L599.3 636.5L610.7 621.5L619.3 599.1L614 593.3L618 585.3L628 582.1L637.5 574.4L654.3 583.2L673.6 582.2L679 572.3L694.5 572.9L704.5 579.6L725.6 581.3L731.2 572.4L738.5 571.1L743.3 562.8L751.6 563.1L762.9 570.2L767.3 577.8L783.8 570.6L785 562.4L801.8 554.7L812.3 563L829.7 565.7L835.9 570.7L842.6 565.8L858.3 573.8L865.6 581.8L894.8 569.4L896.5 577.8L891.3 589.7L902.7 598.8L917.5 599L927.8 607.5L946.1 602.5L956.7 603.4L965.1 608.3L964.7 614.7L977.3 613.6L971.9 636.2L985 642.4L982.6 666.9L974.1 678.8L970.9 693.6L975.1 700.5L968.7 706.8L979.1 714L982 720.7L975.6 726.6L974.5 735.3L963.1 741.1L960.9 750.3L947.2 755.7L941.4 761.3L940.5 776.2L930.8 787.1L920.1 782.9L912.5 786.7L908.9 794.9L924.3 817.7L918.1 827.5L924.1 834.2L924.5 841.9L912.1 850.7L912.7 871.7L917.8 881L911.1 887.8L914.6 905L911.8 909.4Z"/><path class="m-fr" d="M1000 608L1000 941.8L996.9 936L985.9 927.3L982.5 917.4L966.5 916.6L962.4 908.7L914.6 905L911.1 887.8L917.8 881L912.7 871.7L912.1 850.7L924.5 841.9L924.1 834.2L918.1 827.5L924.3 817.7L908.9 794.9L912.5 786.7L920.1 782.9L930.8 787.1L940.5 776.2L941.4 761.3L947.2 755.7L960.9 750.3L963.1 741.1L974.5 735.3L975.6 726.6L982 720.7L979.1 714L968.7 706.8L975.1 700.5L970.9 693.6L974.1 678.8L982.6 666.9L985 642.4L971.9 636.2L977.3 613.6L1000 608Z"/><path class="m-fr" d="M9.7 877.7L43.1 880.9L52.1 887.9L76.7 887L87.1 902.3L91.9 900.4L104.8 908.5L123.4 903.1L125.5 910.7L138.8 924.8L143.8 942.5L141.7 950.3L144.3 961.1L153.5 975.6L149 988.3L140.5 980.3L130.3 977.2L122.2 979.6L120.1 996.6L109.9 1008.2L103.7 1050.5L96.6 1058.8L87.7 1078.1L85.3 1074.6L70.2 1082.4L63.7 1081L45.7 1092L37.6 1086.1L33 1095.3L36.5 1105.3L43.1 1110.3L43.1 1130.4L50 1130L51 1145.6L0 1145.6L0 881.9L9.7 877.7Z"/><path class="m-fr" d="M914.6 905L962.4 908.7L966.5 916.6L982.5 917.4L985.9 927.3L996.9 936L1000 941.8L1000 1145.6L762.2 1145.6L759.9 1140.1L769.7 1137.2L775.8 1118L784.8 1116.2L789.2 1110.3L784.4 1099.5L778.9 1097.3L758.5 1101.3L758.5 1087.8L776 1076.3L766.7 1056.8L766.2 1047.6L770.3 1039.4L780.8 1040.7L791.1 1037.6L797.2 1043.6L813.1 1036.3L813.9 1025.4L805.2 1027.6L798.1 1023.4L795.6 1010.7L783.9 1008.9L786.7 992.7L781.4 980.4L782.1 965.5L777.6 954.1L796.2 943.9L810.9 941.5L822.9 931.3L846.8 927.1L849.6 918L843.3 910.3L852.5 905.2L863.8 911.6L873 904L885.2 920L896.6 919.7L902.6 930L910.3 929.2L911.8 909.4L914.6 905Z"/><path class="m-hdf" d="M580.7 499.6L591.2 505.6L582.4 513.5L584 522L571.9 522.5L568.6 528.7L559.1 528.5L560.6 511.9L573 507L580.7 499.6ZM257.7 60.6L267.4 52.5L284.8 53.8L285.4 45L294.4 46.3L336.3 33.1L354.3 36.8L405.5 16.7L411.2 29.2L414.9 61.5L426.4 70.1L434.8 91.9L420.3 106.1L426.3 109.6L427.2 136.2L435.6 162.2L463.8 162L470.3 178.1L485.4 194.8L487 203.9L496 212.8L507.9 209.6L515.3 220.2L524.9 224.8L533 220.2L538.1 199.5L566.8 183.7L580.1 179.2L589.4 183L596.9 172L610.8 178.3L626.8 203.4L631.1 214.7L642.3 214.8L646.9 221.4L648.3 233.1L641 244L645.8 262.6L650.9 268.8L654.8 286.5L652.9 296.4L656.5 312.7L682.3 325.7L686.9 332L705.8 323.5L720 309.6L735.4 315.2L727.6 328L736.4 330L752 326.8L757.7 332.3L765.1 328.7L777.5 346.7L784.5 352L787.7 385.5L782.5 395.2L787.7 414.5L800.1 431.2L807.3 426.4L808.9 410.1L812.7 406L848.4 405.7L860.9 417.1L867.5 417.9L887.4 406.3L896.2 407.2L907.6 402.5L911.1 410.2L939.7 433.8L940.5 446.8L968.7 447.2L973.5 455.6L962.5 466.2L952.6 484.3L948.9 499L950.5 506.1L941.3 520L965.1 519.8L965.3 533.6L975.4 549.2L972.1 559.2L957.3 567.2L953.3 565.4L944.5 580.5L951.8 597.5L946.1 602.5L927.8 607.5L917.5 599L902.7 598.8L891.3 589.7L896.5 577.8L894.8 569.4L865.6 581.8L858.3 573.8L842.6 565.8L835.9 570.7L829.7 565.7L812.3 563L801.8 554.7L785 562.4L783.8 570.6L767.3 577.8L762.9 570.2L751.6 563.1L743.3 562.8L738.5 571.1L731.2 572.4L725.6 581.3L704.5 579.6L694.5 572.9L679 572.3L673.6 582.2L654.3 583.2L637.5 574.4L628 582.1L618 585.3L599.2 576.7L589.9 562.9L591.4 547.4L598 542.6L594.9 530.4L590.5 527.6L603 503.9L612.2 494.3L603.9 486L607.7 475.5L620 475.6L623.2 470.5L612.1 462.9L604.6 450.7L576.8 445.2L565.6 451.7L564.5 441.5L587.9 427L560.9 397.6L556.1 382.6L567.9 376.1L585.2 358.7L577.7 351L572.1 358.1L565 354.6L564.7 334.5L547.4 320.6L525.1 326.5L518.6 318.9L519.1 308.6L500.3 313.9L492.2 308.9L496.1 301.3L494.3 285.5L487.8 283.5L493.7 270.9L505.9 259.2L515.2 258.1L505.2 244.7L494.6 237.9L481 240.9L477.1 264.9L466.3 267.1L462.3 258L452.4 257.2L434.1 265L419.2 254.4L411.7 261.6L402.4 258.4L401.2 251.8L388.5 258L373 246.1L365.8 244.4L358.6 236.1L350.2 236.6L343.6 229.8L350.2 223.7L336.2 206.7L335.9 200.1L359.8 186.5L347.8 177.4L336.6 178.9L305.9 175.2L292.5 160.4L288.8 142.1L266.2 82.2L253.4 64.2L243.3 59.9L257.7 60.6Z"/><path class="m-hdf" d="M155.6 721L165 728.5L165.5 745.2L184.4 750.2L197.7 739.3L216.6 744.7L229.4 743.7L240.6 752.3L255.4 752.4L261.5 755.9L273.4 748.5L294.1 748.3L317 755.2L327.4 755L334.8 766L346.1 772.7L359.2 770.2L371.4 774.5L382.4 791.5L391.9 783.9L398.9 786.9L414.1 804L422.7 796.3L431.8 797L433.9 812.8L440.6 817.3L447.7 812.2L447.9 803.2L453.4 789.4L471 788.2L481.7 794.9L490.9 792.9L488.1 782.3L491.8 770L506.2 771.5L510.9 758.3L530.8 748.2L542.2 754.6L555.8 745.4L568.2 760L580.7 743L599.5 746.5L598.5 768.1L592.5 772.5L597.5 785.9L591 790.5L600.7 800.5L606.7 815L602.4 816.7L603.9 832.3L600.4 844.1L592 845.8L600.4 858.6L595.6 872L613.8 880.8L614.5 886.6L604 891.2L593.4 887.3L590.7 921L585.3 923.2L584.7 934.9L573.9 943.1L559.8 939.7L547.3 949.2L552.9 961.9L571.2 967.6L568.1 982L572.8 998.6L567.3 1004.9L560.3 994.8L545.3 999.8L549.4 1006L548.4 1018L560.1 1020L559.5 1006.4L576.3 1009L578.8 1015L594.1 1015L598.9 1019.2L600.5 1033.9L606.7 1038.6L591.3 1044.2L590.7 1051.2L583.7 1057.1L575.7 1073.6L562.2 1070.9L550.7 1079.7L525.9 1074.1L523.7 1078.5L510.5 1082.2L506.8 1074.5L488.8 1071.5L487.1 1079.4L475.8 1087.1L459.9 1084.5L448.5 1071.2L435 1062L420.5 1077.1L409.5 1067.2L386.4 1063L390.9 1057.1L380.2 1047.7L360.4 1038.7L353 1040.3L337.7 1033.8L325.7 1020.8L317.4 1034.8L305.9 1038.5L294.5 1023.8L282 1027.5L265.3 1018.1L253.2 1019L245.7 1009L220.5 1026.4L211.4 1022.2L207 1027.6L197.1 1027.2L181.4 1033.3L178.7 1028.7L168 1029.5L151 1021.4L137.3 1027L132.9 1024.1L130.2 1002.4L120.1 996.6L122.2 979.6L130.3 977.2L140.5 980.3L149 988.3L153.5 975.6L144.3 961.1L141.7 950.3L143.8 942.5L138.8 924.8L125.5 910.7L123.4 903.1L126.4 890.1L134.7 876.6L144.4 870.4L143.8 862.5L149.2 853.4L143 848.4L135.9 857.7L125.2 850.9L134.9 835.3L127.9 833.2L128.8 822.9L123.7 814.9L120.6 799.1L126 790.8L121.6 777.9L127.2 764.1L136.3 759.7L130.2 750.1L120.2 759.7L115.1 752.4L123.9 745.1L125.3 733.6L134.1 729.3L132.8 722.4L147.1 718.9L155.6 721Z"/><path class="m-hdf" d="M253.4 64.2L266.2 82.2L288.8 142.1L292.5 160.4L305.9 175.2L336.6 178.9L347.8 177.4L359.8 186.5L335.9 200.1L336.2 206.7L350.2 223.7L343.6 229.8L350.2 236.6L358.6 236.1L365.8 244.4L373 246.1L388.5 258L401.2 251.8L402.4 258.4L411.7 261.6L419.2 254.4L434.1 265L452.4 257.2L462.3 258L466.3 267.1L477.1 264.9L481 240.9L494.6 237.9L505.2 244.7L515.2 258.1L505.9 259.2L493.7 270.9L487.8 283.5L494.3 285.5L496.1 301.3L492.2 308.9L500.3 313.9L519.1 308.6L518.6 318.9L525.1 326.5L547.4 320.6L564.7 334.5L565 354.6L572.1 358.1L577.7 351L585.2 358.7L567.9 376.1L556.1 382.6L560.9 397.6L587.9 427L564.5 441.5L565.6 451.7L576.8 445.2L604.6 450.7L612.1 462.9L623.2 470.5L620 475.6L607.7 475.5L603.9 486L612.2 494.3L603 503.9L590.5 527.6L594.9 530.4L598 542.6L591.4 547.4L589.9 562.9L584.6 567.3L564.2 560L552.1 566.8L540.5 563L531.2 572.4L517.5 569L511.1 550.4L494.1 558.3L487.8 567.3L479 570.9L472 565.8L485.4 543.2L479.1 533.2L467.7 524.8L454.9 542.8L435.1 538L430.5 532.6L415.6 531.4L416.7 523.4L409.2 516.3L400.8 530.5L394.9 516.9L383.6 518.3L372.9 525.6L366 544.7L360.9 538.1L347.6 533.6L353.4 514.5L352.5 509.2L361 499.9L388.4 488.6L384.8 481.6L373.7 471.9L357.8 467.7L349.6 472.2L345.8 480.5L335.8 470.2L322.4 478.9L311.8 470.5L303.7 479.5L294 476.4L279.4 481L274.7 488.3L261.9 480L249.4 485.1L239.4 456.6L229.3 449L221.4 448.5L198.8 432.1L206.4 426.4L199.4 417L192.5 426.7L178.3 421.4L177.1 415.9L154.3 401.4L145.4 400.2L108.7 416.5L93.3 395L77.8 391.1L69.7 381.3L74.6 356.6L77.1 318.6L79.8 307.6L91.3 308.7L78.4 294.2L76.8 289.2L76.4 251.4L71.4 221.9L82.7 203.3L86.2 188.6L86.6 172.6L77.3 140.8L79.2 131L99 127.3L128.4 96.1L146 87.2L176.7 76.6L182.9 78L191.8 71.8L235.7 64.2L243.3 59.9L253.4 64.2ZM560.6 511.9L559.1 528.5L568.6 528.7L571.9 522.5L584 522L582.4 513.5L591.2 505.6L580.7 499.6L573 507L560.6 511.9Z"/><path class="m-fr" d="M20.1 561.1L24.9 553.9L37 558.3L34.6 570L56.5 585.1L60 593.1L75.9 605L82.7 618.2L111.3 634.5L116.4 646.4L122.1 649.7L131.3 692.5L147.1 718.9L132.8 722.4L134.1 729.3L125.3 733.6L123.9 745.1L115.1 752.4L120.2 759.7L130.2 750.1L136.3 759.7L127.2 764.1L121.6 777.9L126 790.8L120.6 799.1L123.7 814.9L128.8 822.9L127.9 833.2L134.9 835.3L125.2 850.9L135.9 857.7L143 848.4L149.2 853.4L143.8 862.5L144.4 870.4L134.7 876.6L126.4 890.1L123.4 903.1L104.8 908.5L91.9 900.4L87.1 902.3L76.7 887L52.1 887.9L43.1 880.9L9.7 877.7L0 881.9L0 562.9L10.7 556.5L20.1 561.1Z"/><path class="m-fr" d="M420.1 1143.6L414.2 1135.7L417.1 1123.6L407.8 1114L406 1106.8L419.6 1092.8L414.2 1086.7L435 1062L448.5 1071.2L459.9 1084.5L475.8 1087.1L487.1 1079.4L488.8 1071.5L506.8 1074.5L510.5 1082.2L523.7 1078.5L525.9 1074.1L550.7 1079.7L562.2 1070.9L575.7 1073.6L583.7 1057.1L615.3 1066.6L611.4 1075.2L621 1087L616.4 1110.4L644.7 1133.8L648.3 1145.6L420.1 1143.6Z"/><path class="m-fr" d="M50 1130L43.1 1130.4L43.1 1110.3L36.5 1105.3L33 1095.3L37.6 1086.1L45.7 1092L63.7 1081L70.2 1082.4L85.3 1074.6L87.7 1078.1L109.7 1077.9L116.5 1089.1L126.6 1095.4L138.9 1085.7L150.6 1088.5L151.4 1081L162.7 1079.3L174.7 1089L169.9 1101.6L176 1109.5L183.5 1098.4L190.7 1097.1L199.3 1107.7L217.6 1108.1L228.3 1120.3L249.1 1111.4L263.4 1114.1L261.3 1122.7L272.9 1126.7L279.8 1133.7L280.4 1143.6L289.5 1145.6L51 1145.6L50 1130Z"/><path class="m-hdf" d="M35.2 533L45 500.3L55.1 484.8L67.3 477.6L83.5 493.3L94 491L109.6 499L113.2 494.6L106 478.5L92.4 477.7L82.6 462.3L82.1 455.9L67.6 453.8L63.7 442L68.1 406.3L75 402L89.1 401.1L98.8 405.4L108.7 416.5L145.4 400.2L154.3 401.4L177.1 415.9L178.3 421.4L192.5 426.7L199.4 417L206.4 426.4L198.8 432.1L221.4 448.5L229.3 449L239.4 456.6L249.4 485.1L261.9 480L274.7 488.3L279.4 481L294 476.4L303.7 479.5L311.8 470.5L322.4 478.9L335.8 470.2L345.8 480.5L349.6 472.2L357.8 467.7L373.7 471.9L384.8 481.6L388.4 488.6L361 499.9L352.5 509.2L353.4 514.5L347.6 533.6L360.9 538.1L366 544.7L372.9 525.6L383.6 518.3L394.9 516.9L400.8 530.5L409.2 516.3L416.7 523.4L415.6 531.4L430.5 532.6L435.1 538L454.9 542.8L467.7 524.8L479.1 533.2L485.4 543.2L472 565.8L479 570.9L487.8 567.3L494.1 558.3L511.1 550.4L517.5 569L531.2 572.4L540.5 563L552.1 566.8L564.2 560L584.6 567.3L589.9 562.9L599.2 576.7L618 585.3L614 593.3L619.3 599.1L610.7 621.5L599.3 636.5L600 652.3L587.6 661.8L588.3 673.7L578.3 680.1L586 685L588.5 701.1L580.6 706L591.1 719.5L599.5 746.5L580.7 743L568.2 760L555.8 745.4L542.2 754.6L530.8 748.2L510.9 758.3L506.2 771.5L491.8 770L488.1 782.3L490.9 792.9L481.7 794.9L471 788.2L453.4 789.4L447.9 803.2L447.7 812.2L440.6 817.3L433.9 812.8L431.8 797L422.7 796.3L414.1 804L398.9 786.9L391.9 783.9L382.4 791.5L371.4 774.5L359.2 770.2L346.1 772.7L334.8 766L327.4 755L317 755.2L294.1 748.3L273.4 748.5L261.5 755.9L255.4 752.4L240.6 752.3L229.4 743.7L216.6 744.7L197.7 739.3L184.4 750.2L165.5 745.2L165 728.5L155.6 721L147.1 718.9L138.3 707L131.3 692.5L122.1 649.7L116.4 646.4L111.3 634.5L82.7 618.2L75.9 605L60 593.1L56.5 585.1L34.6 570L37 558.3L24.9 553.9L20.1 561.1L10.7 556.5L35.2 533Z"/><path class="m-fr" d="M321.1 1145.6L317.3 1145.6L319 1145.1L321.1 1145.6Z"/><path class="m-fr" d="M417.1 1123.6L414.2 1135.7L420.2 1145.6L319 1145.1L321.7 1137L333.3 1142.7L337 1135.9L350.7 1134.5L358.4 1142.3L376.1 1142.9L378.8 1138L394.8 1128.5L400.8 1116.4L407.8 1114L417.1 1123.6Z"/><path class="m-fr" d="M414.2 1086.7L419.6 1092.8L406 1106.8L407.8 1114L400.8 1116.4L394.8 1128.5L378.8 1138L376.1 1142.9L358.4 1142.3L350.7 1134.5L337 1135.9L333.3 1142.7L321.7 1137L317.3 1145.6L289.5 1145.6L280.4 1143.6L279.8 1133.7L272.9 1126.7L261.3 1122.7L263.4 1114.1L249.1 1111.4L228.3 1120.3L217.6 1108.1L199.3 1107.7L190.7 1097.1L183.5 1098.4L176 1109.5L169.9 1101.6L174.7 1089L162.7 1079.3L151.4 1081L150.6 1088.5L138.9 1085.7L126.6 1095.4L116.5 1089.1L109.7 1077.9L87.7 1078.1L96.6 1058.8L103.7 1050.5L109.9 1008.2L120.1 996.6L130.2 1002.4L132.9 1024.1L137.3 1027L151 1021.4L168 1029.5L178.7 1028.7L181.4 1033.3L197.1 1027.2L207 1027.6L211.4 1022.2L220.5 1026.4L245.7 1009L253.2 1019L265.3 1018.1L282 1027.5L294.5 1023.8L305.9 1038.5L317.4 1034.8L325.7 1020.8L337.7 1033.8L353 1040.3L360.4 1038.7L380.2 1047.7L390.9 1057.1L386.4 1063L409.5 1067.2L420.5 1077.1L414.2 1086.7Z"/><text class="m-dep" x="898.3" y="538.5" text-anchor="middle">NORD</text><text class="m-dep" x="237.3" y="353.7" text-anchor="middle">PAS-DE-CALAIS</text><text class="m-dep" x="271.2" y="617.7" text-anchor="middle">SOMME</text><text class="m-dep" x="305.1" y="844.7" text-anchor="middle">OISE</text><text class="m-dep" x="762.7" y="828.8" text-anchor="middle">AISNE</text><text class="m-dep" x="813.6" y="142.5" text-anchor="middle">BELGIQUE</text><text class="m-seal" x="91.5" y="89.7" text-anchor="middle">Manche</text><circle class="m-city" cx="579.7" cy="258.7" r="4"/><text class="m-cityl" x="587.7" y="263.7">Lille</text><circle class="m-city" cx="484.7" cy="438.2" r="4"/><text class="m-cityl" x="492.7" y="443.2">Arras</text><circle class="m-city" cx="322.0" cy="649.3" r="4"/><text class="m-cityl" x="330.0" y="654.3">Amiens</text><circle class="m-city" cx="735.6" cy="401.2" r="4"/><text class="m-cityl" x="743.6" y="406.2">Valenciennes</text><circle class="m-city" cx="172.9" cy="89.7" r="4"/><text class="m-cityl" x="180.9" y="94.7">Calais</text><g class="m-pin"><circle cx="386.4" cy="316.7" r="11"/><circle cx="386.4" cy="316.7" r="4" class="m-pin-in"/><text x="404.4" y="314.7" text-anchor="start" class="m-pl">Allouagne · Auchel</text><text x="404.4" y="336.7" text-anchor="start" class="m-pc">FCB Constructions · FCB Charpentes</text></g><g class="m-pin"><circle cx="652.5" cy="460.3" r="11"/><circle cx="652.5" cy="460.3" r="4" class="m-pin-in"/><text x="670.5" y="454.3" text-anchor="start" class="m-pl">Paillencourt</text><text x="670.5" y="476.3" text-anchor="start" class="m-pc">Cambrai Charpente</text></g><g class="m-pin"><circle cx="650.8" cy="491.0" r="11"/><circle cx="650.8" cy="491.0" r="4" class="m-pin-in"/><text x="668.8" y="524.0" text-anchor="start" class="m-pl">Escaudœuvres</text><text x="668.8" y="546.0" text-anchor="start" class="m-pc">Transports HLS</text></g><g class="m-pin"><circle cx="463.7" cy="930.7" r="11"/><circle cx="463.7" cy="930.7" r="4" class="m-pin-in"/><text x="445.7" y="928.7" text-anchor="end" class="m-pl">Longueil-Sainte-Marie</text><text x="445.7" y="950.7" text-anchor="end" class="m-pc">Picardie Charpente</text></g></svg>
+    <ul class="legend" id="legend"></ul>
+  </div>
+</div></div>
+</section>
+
+<!-- ============ SOCIETES (liste) ============ -->
+<section data-view="societes">
+<div class="phead"><div class="wrap">
+  <h1>Nos sociétés</h1>
+  <p>Cinq entreprises indépendantes dans leur métier, complémentaires sur le chantier.</p>
+</div></div>
+<div class="band" style="padding-top:40px"><div class="wrap"><div class="cards" id="listCards"></div></div></div>
+</section>
+
+<!-- ============ FICHE SOCIETE (remplie par script) ============ -->
+<section data-view="fiche" id="fiche">
+<style>
+.fhead{background:var(--navy);color:#fff;padding-block:48px}
+.fhead .back{color:#DCE3EE;font-size:15px;text-decoration:none}
+.fhead .tag{color:#E0A63A;font-weight:600;margin:18px 0 8px}
+.fhead p.lead{color:#DCE3EE;max-width:44em;margin-top:14px;font-size:18px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;padding-block:56px}.fimg{grid-column:1/-1;margin:0;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:21/8;background:#13294B}.fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.fimg figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:600;background:#0B1A33cc;color:#fff;padding:3px 8px;border-radius:4px}@media(max-width:600px){.fimg{aspect-ratio:3/2}}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr}}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:20px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.svc b{display:block;margin-bottom:4px}
+.svc span{color:var(--soft);font-size:15px}
+.idc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;align-self:start}
+.idc dl{margin:14px 0 0;display:grid;gap:12px}
+.idc dt{font-size:13.5px;color:var(--soft)}
+.idc dd{margin:0;font-weight:600}
+.keys{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.keys div{flex:1 1 150px;border-top:3px solid var(--gold);padding-top:10px}
+.keys b{display:block;font-size:28px;font-weight:800;line-height:1.1}
+.keys span{color:var(--soft);font-size:14.5px}
+</style>
+<div class="fhead"><div class="wrap" id="fHead"></div></div>
+<div class="wrap fgrid" id="fBody"></div>
+</section>
+
+<!-- ============ METIERS ============ -->
+<section data-view="metiers">
+<style>
+.mrow{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;padding-block:28px;border-bottom:1px solid var(--line);align-items:start}
+.mrow svg{width:80px;height:80px}
+.mrow p{color:var(--soft);margin-top:8px;max-width:46em}
+.mrow .by{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.mrow .by a{font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);text-decoration:none}
+.mrow .by a:hover{border-color:var(--gold)}
+@media(max-width:560px){.mrow{grid-template-columns:56px minmax(0,1fr);gap:16px}.mrow svg{width:52px;height:52px}}
+</style>
+<div class="phead"><div class="wrap">
+  <h1>Nos métiers</h1>
+  <p>Du béton des fondations à la dernière ferme posée : les compétences du groupe et les sociétés qui les portent.</p>
+</div></div>
+<div class="band" style="padding-top:24px"><div class="wrap" id="metierList"></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section data-view="contact">
+<style>
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;padding-block:56px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+form{display:grid;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border-radius:6px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+#sent{display:none;padding:14px;border-radius:6px;background:light-dark(#FFF4DC,#2A2410);font-weight:500}
+.addr{display:grid;gap:14px}
+.addr div{border-left:3px solid var(--gold);padding-left:14px}
+.addr b{display:block}
+.addr span{color:var(--soft);font-size:15px}
+</style>
+<div class="phead"><div class="wrap">
+  <h1>Contact & devis</h1>
+  <p>Décrivez votre projet : nous le transmettons à la société du groupe la mieux placée pour y répondre.</p>
+</div></div>
+<div class="wrap cgrid">
+  <form id="devis" novalidate>
+    <div class="two">
+      <label>Nom<input id="c-nom" name="nom" autocomplete="name" required></label>
+      <label>Société (facultatif)<input id="c-soc" name="societe" autocomplete="organization"></label>
+    </div>
+    <div class="two">
+      <label>E-mail<input id="c-mail" name="email" type="email" autocomplete="email" required></label>
+      <label>Téléphone<input id="c-tel" name="tel" type="tel" autocomplete="tel"></label>
+    </div>
+    <label>Votre besoin
+      <select id="c-besoin" name="besoin">
+        <option>Charpente traditionnelle</option><option>Charpente industrielle</option><option>Lamellé-collé</option><option>Ossature bois</option><option>Gros œuvre / maçonnerie</option><option>Préfabrication béton</option><option>Transport</option><option>Autre</option>
+      </select>
+    </label>
+    <label>Lieu du chantier<input id="c-lieu" name="lieu" placeholder="Ville ou code postal"></label>
+    <label>Votre projet<textarea id="c-msg" name="message" placeholder="Type de bâtiment, surface, délais…"></textarea></label>
+    <button class="btn" type="submit" style="justify-self:start">Envoyer la demande</button>
+    <p id="sent" role="status">Merci. Ce formulaire est une maquette : il n'est pas encore relié à une adresse e-mail, votre demande n'a donc pas été envoyée.</p>
+  </form>
+  <div>
+    <h2 style="font-size:26px">Nos adresses</h2>
+    <div class="addr" id="addr" style="margin-top:20px"></div>
+  </div>
+</div>
+</section>
+<!-- ============ REALISATIONS ============ -->
+<section data-view="realisations">
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:28px}
+.rz{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.rz figure{margin:0;position:relative;aspect-ratio:3/2;overflow:hidden;background:#13294B}.rz img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}.rz figcaption{position:absolute;left:10px;bottom:10px;font-size:12.5px;font-weight:600;background:#0B1A33cc;color:#fff;padding:3px 8px;border-radius:4px}
+.rz div{padding:18px;display:grid;gap:6px}
+.rz .tag{font-size:13.5px;color:var(--goldtx);font-weight:600}
+.rz p{color:var(--soft);font-size:15px}
+.rz a{font-weight:600;font-size:14.5px;margin-top:4px}
+.note{font-size:14px;color:var(--soft);margin-top:18px;max-width:50em}
+</style>
+<div class="phead"><div class="wrap">
+  <h1>Réalisations</h1>
+  <p>Charpentes, ossatures bois, lamellé-collé et gros œuvre : quelques chantiers menés par les sociétés du groupe.</p>
+</div></div>
+<div class="band" style="padding-top:36px"><div class="wrap">
+  <div class="chips" id="rzChips" role="group" aria-label="Filtrer par métier"></div>
+  <div class="gal" id="rzGal"></div>
+  <p class="note">Photos : Cambrai Charpente, FCB Charpentes et FCB Constructions. Les visuels marqués « Photo d'illustration » seront remplacés par des photos des chantiers concernés.</p>
+</div></div>
+</section>
+
+<!-- ============ RECRUTEMENT ============ -->
+<section data-view="recrutement">
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.why div{border-top:3px solid var(--gold);padding-top:12px}
+.why b{display:block;font-size:19px;margin-bottom:6px}
+.why p{color:var(--soft);font-size:15.5px}
+.jobs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:28px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:grid;gap:8px;align-content:start}
+.job h3{font-size:18.5px}
+.job p{color:var(--soft);font-size:15px}
+.job .where{display:flex;flex-wrap:wrap;gap:6px}
+.job .where span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:light-dark(#F3EBDD,#22304F)}
+.job button{justify-self:start;font:inherit;font-size:15px;font-weight:600;background:none;border:0;padding:8px 0;color:var(--goldtx);cursor:pointer;min-height:44px}
+</style>
+<div class="phead"><div class="wrap">
+  <h1>Rejoindre le groupe</h1>
+  <p>Du bureau d'études au chantier, en passant par l'atelier et la route : cinq sociétés, de nombreux métiers du bâtiment et du bois.</p>
+</div></div>
+<div class="band" style="padding-bottom:24px"><div class="wrap">
+  <h2>Pourquoi <em class="f">nous rejoindre ?</em></h2>
+  <div class="why">
+    <div><b>Un savoir-faire transmis</b><p>Un métier de charpentier transmis dans la même famille depuis 1872, sur six générations.</p></div>
+    <div><b>Tout le parcours d'un ouvrage</b><p>Étude, fabrication en atelier, livraison, pose : vous voyez un projet de bout en bout.</p></div>
+    <div><b>Cinq sites dans la région</b><p>Allouagne, Auchel, Paillencourt, Escaudœuvres et Longueil-Sainte-Marie.</p></div>
+  </div>
+</div></div>
+<div class="band" style="padding-top:40px"><div class="wrap">
+  <h2>Nos métiers</h2>
+  <p class="intro" style="color:var(--soft);margin-top:12px;max-width:46em">Ces métiers existent dans le groupe. Les postes ouverts varient au fil de l'année : envoyez-nous une candidature, nous la transmettons à la société concernée.</p>
+  <div class="jobs" id="jobs"></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="candTitle">Candidature spontanée</h2>
+  <form id="cand" novalidate style="margin-top:24px;max-width:760px">
+    <div class="two">
+      <label>Nom et prénom<input id="r-nom" name="nom" autocomplete="name" required></label>
+      <label>Téléphone<input id="r-tel" name="tel" type="tel" autocomplete="tel"></label>
+    </div>
+    <div class="two">
+      <label>E-mail<input id="r-mail" name="email" type="email" autocomplete="email" required></label>
+      <label>Ville<input id="r-ville" name="ville" autocomplete="address-level2"></label>
+    </div>
+    <div class="two">
+      <label>Métier visé<select id="r-metier" name="metier"></select></label>
+      <label>Société souhaitée<select id="r-soc" name="societe"><option>Peu importe</option></select></label>
+    </div>
+    <label>CV (PDF ou photo)<input id="r-cv" name="cv" type="file" accept=".pdf,image/*"></label>
+    <label>Quelques mots sur vous<textarea id="r-msg" name="message" placeholder="Expérience, permis, disponibilité…"></textarea></label>
+    <button class="btn" type="submit" style="justify-self:start">Envoyer ma candidature</button>
+    <p id="candSent" role="status" style="display:none;padding:14px;border-radius:6px;background:light-dark(#FFF4DC,#2A2410);font-weight:500">Merci. Ce formulaire est une maquette : il n'est pas encore relié à une adresse e-mail, votre candidature n'a donc pas été envoyée.</p>
+  </form>
+</div></div>
+</section>
+</main>
+
+<style>
+footer{background:#0B1A33;color:#B4BDCC;padding-block:44px 28px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:28px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:#fff}
+footer .src{grid-column:1/-1;border-top:1px solid #2A3756;padding-top:18px;font-size:13.5px}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap">
+  <div><b>Groupe Bois & Bâtisseurs</b><p>Savoir-faire depuis 1872. Charpente, lamellé-collé, ossature bois, gros œuvre et transport dans les Hauts-de-France.</p></div>
+  <div><b>Sociétés</b><div id="footCos"></div></div>
+  <div><b>Navigation</b><a href="#groupe">Le groupe</a><a href="#metiers">Métiers</a><a href="#realisations">Réalisations</a><a href="#recrutement">Recrutement</a><a href="#contact">Contact & devis</a></div>
+  <p class="src">Informations issues des sites des sociétés et des registres légaux publics (Pappers, Societe.com, Verif, Xerfi), décembre 2026. Les effectifs sont des tranches déclarées et peuvent avoir évolué.</p>
+</div></footer>
+
+<script>
+{
+const C=[
+ {id:'cambrai-charpente',n:'Cambrai Charpente',tag:'Charpente bois & ossature bois',city:'Paillencourt (Nord)',lat:50.248,lon:3.275,
+  lead:"La maison mère du savoir-faire familial. Depuis 1972 à Paillencourt, entre Cambrai et Valenciennes, Cambrai Charpente étudie, fabrique, livre et pose des charpentes bois et des ossatures bois.",
+  short:"Charpentes traditionnelles et industrielles, ossature bois, du bureau d'études à la pose.",
+  keys:[['1872','origine du savoir-faire'],['4 ha','de site, dont 4 500 m² couverts'],['30 m','grues mobiles embarquées sur les camions de livraison']],
+  svc:[['Bureau d\u2019études','Étude de faisabilité, devis et plans détaillés.'],['Charpente traditionnelle','Charpentes bois sur mesure.'],['Charpente industrielle','Fermettes fabriquées dans un atelier grand format, par centaines chaque jour.'],['Ossature bois','Maisons individuelles et bâtiments à ossature bois.'],['Livraison','Camions équipés de grues de 30 m.'],['Pose','Équipes de pose sur chantier.']],
+  zone:"Un grand quart nord de la France : du Nord à la région parisienne, de la Somme à la Champagne-Ardenne.",
+  addr:"Rue d'Hem Lenglet, 59295 Paillencourt",tel:'03 27 79 15 15',web:'https://www.cambrai-charpente.com/',since:'1872 (à Paillencourt depuis 1972)',img:'img/cc-site.jpg',imgAlt:'Vue aérienne du site de Cambrai Charpente à Paillencourt',extra:[['Structures','Marquées CE']]},
+ {id:'fcb-charpentes',n:'FCB Charpentes',tag:'Lamellé-collé',city:'Allouagne & Auchel (Pas-de-Calais)',lat:50.51,lon:2.47,
+  lead:"Spécialiste de la charpente en bois lamellé-collé, avec son propre atelier de fabrication à Auchel et ses équipes de pose sur chantier.",
+  short:"Charpentes en lamellé-collé, fabriquées dans son atelier d'Auchel et posées par ses équipes.",
+  keys:[['2015','création de la société'],['14','salariés environ']],
+  svc:[['Fabrication','Poutres et charpentes en lamellé-collé dans l\u2019atelier d\u2019Auchel, dont le chêne.'],['Fourniture seule','Le lamellé-collé peut être livré seul, prêt à monter.'],['Charpente posée','Fabrication et montage de la charpente sur chantier.']],
+  zone:"Siège à Allouagne, atelier à Auchel (Pas-de-Calais).",
+  addr:"ZI Pont du Réveillon, 62157 Allouagne · Atelier : ZI, bd Jacques Dewavrin, 62260 Auchel",tel:'03 21 26 81 74',since:'2015',img:'img/fcbc-coupole.jpg',imgAlt:'Charpente en arcs de lamellé-collé cintré par FCB Charpentes'},
+ {id:'fcb-constructions',n:'FCB Constructions',tag:'Gros œuvre & préfa béton',city:'Allouagne (Pas-de-Calais)',lat:50.535,lon:2.51,
+  lead:"Entreprise de gros œuvre et de préfabrication béton implantée à Allouagne, près de Béthune. Armatures, béton et éléments préfabriqués sont produits sur son propre site.",
+  short:"Gros œuvre et préfabrication béton : longrines, éléments banchés, armatures.",
+  keys:[['20','collaborateurs'],['Allouagne','atelier de préfa, armatures et centrale à béton']],
+  svc:[['Gros œuvre','Logements individuels et collectifs, bâtiments tertiaires, commerciaux, sportifs et de stockage.'],['Préfabrication béton','Longrines, éléments banchés et pièces béton prêtes à poser, fabriqués à l\u2019abri dans l\u2019atelier.'],['Armatures','Façonnées dans l\u2019atelier d\u2019Allouagne.'],['Centrale à béton','Béton produit par la centrale de l\u2019entreprise.']],
+  zone:"Basée à Allouagne, près de Béthune (Pas-de-Calais).",
+  addr:"ZI Pont du Réveillon, 62157 Allouagne",tel:'03 21 54 10 11',web:'https://www.sas-fcb.com/',since:'2019',img:'img/fcb-aire.jpg',imgAlt:'Résidence de 37 logements à Aire-sur-la-Lys, gros œuvre FCB'},
+ {id:'picardie-charpente',n:'Picardie Charpente',tag:'Charpente industrielle',city:'Longueil-Sainte-Marie (Oise)',lat:49.36,lon:2.71,
+  lead:"Implantée depuis 1982 dans la zone industrielle du Port Salut, près de Compiègne, Picardie Charpente conçoit, fabrique, livre et pose des charpentes industrielles en bois.",
+  short:"Fermettes et charpentes industrielles sur mesure, planchers et structures bois, dans l'Oise.",
+  keys:[['1982','création'],['Oise','Compiègne, Senlis, Chantilly, Creil']],
+  svc:[['Charpente industrielle','Fermettes pour combles perdus ou aménageables, toitures en T, en L et sur mesure.'],['Pan cassé','Conception et fabrication.'],['Planchers et structures bois','Planchers en bois et structures sur mesure.'],['Livraison et pose','Devis gratuit, livraison et pose des charpentes.']],
+  zone:"Oise : Compiègne, Senlis, Chantilly, Creil, Pont-Sainte-Maxence, Crépy-en-Valois.",
+  addr:"373 rue des Ormelets, ZI du Port Salut, 60126 Longueil-Sainte-Marie",tel:'03 44 40 56 44',web:'https://www.picardie-charpente.fr/',since:'1982',img:'img/ill-charpente.jpg',imgAlt:'Charpente en bois',ill:1},
+ {id:'transports-hls',n:'Transports HLS',tag:'Transport routier',city:'Escaudœuvres (Nord)',lat:50.19,lon:3.27,
+  lead:"Société de transport routier de marchandises basée dans le Cambrésis, à quelques kilomètres de Paillencourt.",
+  short:"Transport routier de marchandises interurbain depuis le Cambrésis.",
+  keys:[['2016','création'],['12','salariés environ']],
+  svc:[['Transport routier de fret','Transport interurbain de marchandises.']],
+  zone:"Basée dans le Cambrésis (Nord).",
+  addr:"309 D rue Jean Jaurès, 59161 Escaudœuvres",since:'2016'}
+];
+const M=[
+ {n:'Béton & gros œuvre',d:"Gros œuvre de bâtiments et préfabrication béton : longrines, éléments banchés, armatures et béton produits sur site.",by:['fcb-constructions'],
+  i:'<path d="M6 20h30v14H6Z"/><path d="M6 20l8-8h30l-8 8M36 34l8-8V12"/><g stroke="#C98A1B"><circle cx="13" cy="27" r="3.2"/><circle cx="21" cy="27" r="3.2"/><circle cx="29" cy="27" r="3.2"/></g>'},
+ {n:'Ossature bois',d:"Murs à ossature bois préparés en atelier pour des maisons et bâtiments rapides à monter.",by:['cambrai-charpente'],
+  i:'<path d="M6 10h36v30H6Z"/><path d="M15 10v30M24 10v30M33 10v30"/><path d="M6 40L42 10" stroke="#C98A1B"/>'},
+ {n:'Charpente',d:"Charpentes traditionnelles taillées sur mesure et charpentes industrielles (fermettes) fabriquées en série.",by:['cambrai-charpente','picardie-charpente','fcb-charpentes'],
+  i:'<path d="M4 36L24 10l20 26Z"/><path d="M24 10v26"/><path d="M24 36L14 23M24 36l10-13" stroke="#C98A1B"/>'},
+ {n:'Lamellé-collé',d:"Poutres en bois lamellé-collé pour les grandes portées et les formes courbes.",by:['fcb-charpentes'],
+  i:'<path d="M4 38Q24 6 44 38" stroke="#C98A1B"/><path d="M4 38v4M44 38v4"/><path d="M4 42Q24 12 44 42"/><path d="M9 33.5Q24 12.5 39 33.5" stroke-width="1.4"/>'},
+ {n:'Transport',d:"Livraison des charpentes et des matériaux, avec camions équipés de grues.",by:['transports-hls','cambrai-charpente'],
+  i:'<path d="M4 33h40"/><path d="M33 33V20h6l5 6v7"/><g stroke="#C98A1B"><path d="M4 22h27v4H4ZM4 26h27v4H4Z"/></g><circle cx="12" cy="37" r="3.5"/><circle cx="37" cy="37" r="3.5"/>'},
+ {n:'Pose',d:"Montage des charpentes et des ossatures bois sur chantier, avec des camions équipés de grues.",by:['cambrai-charpente','fcb-charpentes','picardie-charpente'],
+  i:'<path d="M12 44V5M6 44h12M8 10h34M12 5l-4 5M12 5l30 5"/><path d="M36 10v8"/><path d="M36 18l-6 6M36 18l6 6" stroke-width="1.4"/><path d="M28 24h16v5H28Z" stroke="#C98A1B"/>'}
+];
+const $=s=>document.querySelector(s);
+const ico=(p,s=48)=>`<svg width="${s}" height="${s}" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${p}</svg>`;
+const byId=Object.fromEntries(C.map(c=>[c.id,c]));
+const card=c=>`<a class="co" href="#${c.id}"><span class="tag">${c.tag}</span><h3>${c.n}</h3><p>${c.short}</p><p style="font-size:14px">${c.city}</p><span class="go">Voir la société →</span></a>`;
+$('#homeCards').innerHTML=C.map(card).join('');
+$('#listCards').innerHTML=C.map(card).join('');
+$('#homeMetiers').innerHTML=M.map(m=>`<a class="co" href="#metiers" style="align-items:flex-start">${ico(m.i,44)}<h3 style="font-size:18px">${m.n}</h3></a>`).join('');
+$('#metierList').innerHTML=M.map(m=>`<div class="mrow">${ico(m.i,80)}<div><h3>${m.n}</h3><p>${m.d}</p><div class="by">${m.by.map(id=>`<a href="#${id}">${byId[id].n}</a>`).join('')}</div></div></div>`).join('');
+$('#footCos').innerHTML=C.map(c=>`<a href="#${c.id}">${c.n}</a>`).join('');
+$('#addr').innerHTML=C.map(c=>`<div><b>${c.n}</b><span>${c.addr}${c.tel?`<br>Tél. ${c.tel}`:''}</span></div>`).join('');
+
+/* carte : légende */
+$('#legend').innerHTML=[['Allouagne','FCB Constructions · FCB Charpentes (siège)'],['Auchel','Atelier lamellé-collé FCB Charpentes'],['Paillencourt','Cambrai Charpente'],['Escaudœuvres','Transports HLS'],['Longueil-Sainte-Marie','Picardie Charpente']].map(p=>`<li><i></i><div><b>${p[0]}</b><br><span>${p[1]}</span></div></li>`).join('');
+
+/* fiche */
+const fiche=c=>{
+ $('#fHead').innerHTML=`<a class="back" href="#societes">← Toutes les sociétés</a><p class="tag">${c.tag}</p><h1>${c.n}</h1><p class="lead">${c.lead}</p><div class="keys">${c.keys.map(k=>`<div><b>${k[0]}</b><span style="color:#DCE3EE">${k[1]}</span></div>`).join('')}</div>`;
+ const rows=[['Implantation',c.addr],['Depuis',c.since],['Zone d\u2019intervention',c.zone],...(c.extra||[]),...(c.tel?[['Téléphone',c.tel]]:[])];
+ $('#fBody').innerHTML=`${c.img?`<figure class="fimg"><img src="${c.img}" alt="${c.imgAlt}">${c.ill?'<figcaption>Photo d\u2019illustration</figcaption>':''}</figure>`:''}<div><h2>Savoir-faire</h2><div class="svc">${c.svc.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div>
+  <p style="margin-top:28px"><a class="btn" href="#contact">Demander un devis</a></p></div>
+  <aside class="idc"><h3>En bref</h3><dl>${rows.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')}</dl>${c.web?`<p style="margin-top:18px"><a href="${c.web}" style="font-weight:600;color:var(--goldtx)">Site de la société ↗</a></p>`:''}</aside>`;
+};
+
+
+/* réalisations */
+const RZ=[
+ {t:'Bâtiment collectif complexe',img:'cc-coll',m:'Charpente',co:'cambrai-charpente',d:'Charpente d\u2019un bâtiment collectif à la géométrie complexe.'},
+ {t:'37 logements à Aire-sur-la-Lys',img:'fcb-aire',m:'Gros œuvre',co:'fcb-constructions',d:'Gros œuvre d\u2019une résidence de 37 logements collectifs.'},
+ {t:'Maison individuelle à ossature bois',img:'cc-ossa',m:'Ossature bois',co:'cambrai-charpente',d:'Murs à ossature bois préparés en atelier et levés à la grue.'},
+ {t:'Ensemble de bâtiments à ossature bois',img:'cc-ossa-pose',m:'Ossature bois',co:'cambrai-charpente',d:'Murs à ossature bois et fermettes livrés par camion-grue et montés sur chantier.'},
+ {t:'Montage des murs et des fermettes',img:'cc-ossa-chantier',m:'Ossature bois',co:'cambrai-charpente',d:'Levage des murs à ossature bois puis pose des fermettes, bâtiment par bâtiment.'},
+ {t:'Complexe sportif à Lillers',img:'fcb-lillers',m:'Gros œuvre',co:'fcb-constructions',d:'Complexe sportif réalisé pour la commune de Lillers.'},
+ {t:'Charpente bois traditionnelle',img:'cc-trad',m:'Charpente',co:'cambrai-charpente',d:'Charpente taillée sur mesure, de l\u2019étude à la pose.'},
+ {t:'13 logements et commerce à Divion',img:'fcb-divion',m:'Gros œuvre',co:'fcb-constructions',d:'Immeuble mixte : 13 logements au-dessus d\u2019une surface commerciale.'},
+ {t:'Charpente bois industrielle',img:'cc-indus',m:'Charpente',co:'cambrai-charpente',d:'Fermettes fabriquées en atelier et livrées par camion-grue.'},
+ {t:'Coupole en lamellé-collé cintré',img:'fcbc-coupole',m:'Lamellé-collé',co:'fcb-charpentes',d:'Arcs cintrés en lamellé-collé assemblés en coupole.'},
+ {t:'Bureaux du Conservatoire d\u2019espaces naturels, Lillers',img:'ill-blc',ill:1,m:'Lamellé-collé',co:'fcb-charpentes',d:'Fabrication des lamellés-collés en chêne de la structure. Architecte : Olivier Goudeseune.'},
+ {t:'Bâtiment de stockage à Arques',img:'fcb-arques',m:'Gros œuvre',co:'fcb-constructions',d:'Bâtiment de stockage construit pour un client professionnel.'},
+ {t:'Maison individuelle',img:'fcb-maison',m:'Gros œuvre',co:'fcb-constructions',d:'Gros œuvre d\u2019une maison individuelle.'},
+ {t:'Charpentes industrielles dans l\u2019Oise',img:'ill-charpente',ill:1,m:'Charpente',co:'picardie-charpente',d:'Fermettes sur mesure pour combles perdus ou aménageables, livrées et posées.'}
+];
+const cats=['Tous','Charpente','Ossature bois','Lamellé-collé','Gros œuvre'];let cur='Tous';
+const drawRz=()=>{
+ $('#rzChips').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');
+ $('#rzGal').innerHTML=RZ.filter(r=>cur==='Tous'||r.m===cur).map(r=>`<article class="rz"><figure><img src="img/${r.img}.jpg" alt="${r.t}" loading="lazy">${r.ill?'<figcaption>Photo d\u2019illustration</figcaption>':''}</figure><div><span class="tag">${r.m} · ${byId[r.co].n}</span><h3 style="font-size:19px">${r.t}</h3><p>${r.d}</p><a href="#${r.co}">Voir la société →</a></div></article>`).join('');
+};
+$('#rzChips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;drawRz()}});
+drawRz();
+
+/* recrutement */
+const J=[
+ ['Charpentier / charpentière','Taille, assemblage et levage des charpentes bois sur chantier.',['cambrai-charpente','fcb-charpentes','picardie-charpente']],
+ ['Monteur poseur bois','Pose de charpentes, de fermettes et d\u2019ossatures bois.',['cambrai-charpente','fcb-charpentes','picardie-charpente']],
+ ['Opérateur d\u2019atelier bois','Fabrication des fermettes, poutres lamellées-collées et éléments bois.',['cambrai-charpente','fcb-charpentes','picardie-charpente']],
+ ['Dessinateur-projeteur / métreur','Plans, métrés et préparation des fabrications au bureau d\u2019études.',['cambrai-charpente','fcb-charpentes']],
+ ['Maçon / maçonne','Gros œuvre, fondations, élévation et béton armé.',['fcb-constructions']],
+ ['Opérateur préfabrication béton','Fabrication de longrines, d\u2019éléments banchés et d\u2019armatures dans l\u2019atelier d\u2019Allouagne.',['fcb-constructions']],
+ ['Conducteur / conductrice de travaux','Préparation, suivi et coordination des chantiers.',['cambrai-charpente','fcb-charpentes','fcb-constructions']],
+ ['Chauffeur poids lourd','Livraison des charpentes et transport de marchandises.',['transports-hls','cambrai-charpente']]
+];
+$('#jobs').innerHTML=J.map((j,i)=>`<div class="job"><h3>${j[0]}</h3><p>${j[1]}</p><div class="where">${j[2].map(id=>`<span>${byId[id].n}</span>`).join('')}</div><button type="button" data-j="${i}">Postuler pour ce métier →</button></div>`).join('');
+$('#r-metier').innerHTML=J.map(j=>`<option>${j[0]}</option>`).join('')+'<option>Autre</option>';
+$('#r-soc').innerHTML='<option>Peu importe</option>'+C.map(c=>`<option>${c.n}</option>`).join('');
+$('#jobs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#r-metier').selectedIndex=+b.dataset.j;$('#candTitle').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});$('#r-nom').focus({preventScroll:true})});
+$('#cand').addEventListener('submit',e=>{e.preventDefault();$('#candSent').style.display='block'});
+
+/* routage */
+const views=['accueil','groupe','societes','metiers','realisations','recrutement','contact'];
+const route=()=>{
+ const h=location.hash.slice(1)||'accueil';
+ let v=views.includes(h)?h:(byId[h]?'fiche':'accueil');
+ if(v==='fiche')fiche(byId[h]);
+ document.querySelectorAll('[data-view]').forEach(s=>s.classList.toggle('on',s.dataset.view===v));
+ const navKey=v==='fiche'?'societes':v;
+ document.querySelectorAll('nav a').forEach(a=>{const on=a.getAttribute('href')==='#'+navKey;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ document.title=(v==='accueil'?'':(v==='fiche'?byId[h].n:document.querySelector(`nav a[href="#${v}"]`).textContent)+' · ')+'Groupe Bois & Bâtisseurs';
+ const na=document.querySelector('nav a.on'),nv=document.querySelector('nav');if(na&&nv.scrollWidth>nv.clientWidth)nv.scrollLeft=na.offsetLeft-nv.offsetLeft-16;
+ window.scrollTo(0,0);
+};
+addEventListener('hashchange',route);route();
+
+$('#devis').addEventListener('submit',e=>{e.preventDefault();$('#sent').style.display='block'});
+}
+</script>
+</body>
+</html>
