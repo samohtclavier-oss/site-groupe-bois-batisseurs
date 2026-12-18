@@ -62,11 +62,15 @@ nav a.on{color:#fff;background:#ffffff1f;box-shadow:inset 0 -2px 0 var(--gold)}
 <section data-view="accueil" class="on">
 <style>
 .hero{background:var(--navy);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;padding-block:56px 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center;padding-block:56px 0}
 .hero p.lead{font-size:18.5px;color:#DCE3EE;max-width:34em;margin:20px 0 28px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
-.hero svg.ill{width:100%;height:auto;display:block;align-self:end}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .cta{margin-bottom:8px}}
+.mosaic{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:440px;margin-bottom:56px}
+.mosaic figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#0B1A33}
+.mosaic .m1{grid-row:1/3}
+.mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;font-size:13px;font-weight:600;color:#fff;background:#0B1A33d9;padding:4px 10px;border-radius:4px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:28px}.hero .cta{margin-bottom:0}.mosaic{height:340px;margin-bottom:32px}}@media(max-width:480px){.mosaic{height:280px;gap:8px}.mosaic figcaption{font-size:11.5px;padding:3px 7px}.mosaic .m2 figcaption,.mosaic .m3 figcaption{display:none}}
 .figs{background:var(--gold);color:#13294B}
 .figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-block:26px}
 .figs b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1}
@@ -88,41 +92,11 @@ nav a.on{color:#fff;background:#ffffff1f;box-shadow:inset 0 -2px 0 var(--gold)}
       <p class="lead">Cinq entreprises des Hauts-de-France réunies autour d'un savoir-faire familial né en 1872 : charpente traditionnelle et industrielle, lamellé-collé, ossature bois, gros œuvre et transport.</p>
       <div class="cta"><a class="btn" href="#societes">Découvrir nos sociétés</a><a class="btn ghost" href="#contact">Demander un devis</a></div>
     </div>
-    <svg class="ill" viewBox="0 0 640 420" role="img" aria-label="Illustration : une grue pose une ferme de charpente sur une maison à ossature bois, un camion plateau livre des poutres">
-      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13294B"/><stop offset="1" stop-color="#1D3B6B"/></linearGradient></defs>
-      <rect width="640" height="420" fill="url(#sky)"/>
-      <circle cx="560" cy="70" r="34" fill="#E0A63A" opacity=".9"/>
-      <!-- grue -->
-      <g stroke="#DCE3EE" stroke-width="3" fill="none">
-        <path d="M120 380V60"/><path d="M134 380V60"/>
-        <path d="M120 80l14 20M134 100l-14 20M120 120l14 20M134 140l-14 20M120 160l14 20M134 180l-14 20M120 200l14 20M134 220l-14 20M120 240l14 20M134 260l-14 20M120 280l14 20M134 300l-14 20M120 320l14 20M134 340l-14 20"/>
-        <path d="M70 60H520"/><path d="M70 72H520"/>
-        <path d="M127 20L70 60M127 20L520 60"/><path d="M127 20V60"/>
-      </g>
-      <rect x="64" y="60" width="40" height="24" fill="#DCE3EE"/>
-      <path d="M400 72V150" stroke="#DCE3EE" stroke-width="2"/>
-      <rect x="392" y="146" width="16" height="10" fill="#E0A63A"/>
-      <path d="M400 156L350 196M400 156L450 196" stroke="#DCE3EE" stroke-width="1.5"/>
-      <!-- ferme suspendue -->
-      <g fill="none" stroke="#D9A86C" stroke-width="7" stroke-linejoin="round"><path d="M330 236L400 186L470 236Z"/><path d="M400 186V236M400 236L368 213M400 236L432 213" stroke-width="4"/></g>
-      <!-- maison ossature -->
-      <g stroke="#D9A86C" stroke-width="5" fill="none">
-        <path d="M300 380V290H500V380"/>
-        <path d="M325 380V290M350 380V290M375 380V290M425 380V290M450 380V290M475 380V290"/>
-        <path d="M300 335H500"/><path d="M300 380L375 290" stroke="#E0A63A"/>
-      </g>
-      <g fill="none" stroke="#D9A86C" stroke-width="7" stroke-linejoin="round"><path d="M290 290L400 240L510 290Z"/></g>
-      <!-- camion -->
-      <g>
-        <rect x="140" y="352" width="120" height="10" fill="#DCE3EE"/>
-        <rect x="146" y="332" width="100" height="9" fill="#D9A86C"/><rect x="146" y="342" width="100" height="9" fill="#C98A1B"/>
-        <path d="M262 362V326h22l14 16v20Z" fill="#DCE3EE"/>
-        <circle cx="168" cy="366" r="10" fill="#0B1A33" stroke="#DCE3EE" stroke-width="3"/><circle cx="276" cy="366" r="10" fill="#0B1A33" stroke="#DCE3EE" stroke-width="3"/>
-      </g>
-      <path d="M0 380H640" stroke="#C98A1B" stroke-width="4"/>
-      <rect y="382" width="640" height="38" fill="#0B1A33"/>
-      <path d="M20 404C200 392 440 392 620 404" fill="none" stroke="#C98A1B" stroke-width="3" opacity=".6"/>
-    </svg>
+    <div class="mosaic">
+      <figure class="m1"><img src="img/cc-coll.jpg" alt="Pose de la charpente d'un bâtiment collectif par Cambrai Charpente" fetchpriority="high"><figcaption>Charpente · Cambrai Charpente</figcaption></figure>
+      <figure class="m2"><img src="img/fcbc-coupole.jpg" alt="Coupole en lamellé-collé cintré par FCB Charpentes"><figcaption>Lamellé-collé · FCB Charpentes</figcaption></figure>
+      <figure class="m3"><img src="img/fcb-lillers.jpg" alt="Complexe sportif de Lillers, gros œuvre FCB Constructions"><figcaption>Gros œuvre · FCB Constructions</figcaption></figure>
+    </div>
   </div>
 </div>
 <div class="figs"><div class="wrap">
